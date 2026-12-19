@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persian-business-toolkit"
+version = "0.1.0"
+description = "Dependency-free Persian helpers for Iranian business software: text normalization, mobile validation, Toman formatting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pooya Haghighi" }]
+keywords = ["persian", "farsi", "iran", "normalization", "toman"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
